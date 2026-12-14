@@ -5,4 +5,6 @@ rew_malnutrition_risk_output/
 rew_malnutrition_risk_demo/
 demo_output/
 output/
-data/
+# local data panels stay out of the repo; only the public IPC table is tracked
+data/*
+!data/nigeria/

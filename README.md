@@ -120,11 +120,13 @@ rew_malnutrition_risk/triggers.py    decision profiles, cost-loss value curves
 rew_malnutrition_risk/runner.py      one run end to end
 rew_malnutrition_risk/report.py      HTML report
 rew_malnutrition_risk/synthetic.py   simulated panel for tests and demos
+data/nigeria/                        IPC acute malnutrition phases by LGA, northern Nigeria pilot
 ```
 
 ## Next steps
 
-1. Assemble a real panel for one pilot and rerun the backtest; publish the skill table
+1. Assemble a real panel for the northern Nigeria pilot (`data/nigeria/` holds the IPC
+   labels and benchmark) and rerun the backtest; publish the skill table
    whatever it shows (gate 1 in SCIENTIFIC_BASIS.md).
 2. Add SAM admissions (DHIS2) as a monthly target, as in Tadesse et al. (2025); it is denser
    than surveys and closer to the supply decision.
@@ -134,4 +136,5 @@ rew_malnutrition_risk/synthetic.py   simulated panel for tests and demos
 
 ## License
 
-Code: MIT.
+Code: MIT. The IPC data in `data/nigeria/` are the IPC's; see that folder's README for
+source and credit.
