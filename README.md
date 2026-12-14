@@ -66,15 +66,26 @@ Details, the evidence strength for each input, and the conditions for operationa
 | Tied to a decision | Relative economic value of each trigger threshold for a stated decision profile |
 | Robust to being wrong | Triggers are judged on what acting and not acting cost, which favours actions that are cheap relative to the loss they guard against |
 
-## How it fits REW's nodes
+## How it fits REW's five nodes
 
-* **Node 1 — decision mapping** produces a *decision profile*
+REW works in five steps: map decisions, design triggers, watch signals, decide with
+people, learn ([Response Choice Atlas](https://mjpuma.github.io/response-choice-atlas/)).
+This package is mainly a **Node 2** tool, with the machinery Nodes 3 and 5 need.
+
+* **Node 1 — map decisions** supplies a *decision profile*
   (`examples/profiles/rutf_prepositioning.yaml`): the action, its lead time, the event that
-  justifies it, and what acting and not acting cost.
-* **Nodes 2–3 — information** are this package: the risk outlook at the profile's lead
-  time, the probability of the profile's event, and the caseload and supplies it implies.
-* The trigger evaluation reports how much each probability threshold would have been worth
-  historically, so the threshold can be chosen with the organisation, not for it.
+  justifies it, and what acting, waiting and a false alarm each cost. Profiles correspond
+  to the response types in the atlas.
+* **Node 2 — design triggers** is the core: for a profile, it estimates the probability of
+  the event at the profile's lead time and reports what each probability threshold would
+  have been worth in past seasons (hit rate, false alarms, relative economic value), so the
+  threshold is chosen with the organisation, not for it.
+* **Node 3 — watch signals:** the data adapters and a monthly run produce the risk outlook,
+  caseload and supply needs, and whether the agreed trigger is met (the decision card).
+* **Node 4 — decide, with people:** the card is evidence for analysts to review. Nothing
+  here acts automatically.
+* **Node 5 — learn:** the rolling-origin backtest and the shadow run score past estimates
+  and triggers against what happened, which is how triggers get adjusted.
 
 ## Quick start
 

@@ -14,6 +14,11 @@ caseloads and therapeutic-food needs, and tests trigger rules against a decision
 organisation has actually described: who decides, how far ahead, and what acting, waiting
 and a false alarm each cost.
 
+In REW's five steps (map decisions, design triggers, watch signals, decide with people,
+learn), it is mainly a tool for **designing triggers**, with what watching signals and
+learning from past seasons need. See the
+[Response Choice Atlas](https://mjpuma.github.io/response-choice-atlas/) for the steps.
+
 **It does not predict crises.** Its probabilities come from conditions seen in past data,
 so they are least reliable in a shock without precedent, where they are likely to
 understate risk. It is meant for decisions where acting early costs little compared with
