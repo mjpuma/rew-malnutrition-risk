@@ -1,7 +1,7 @@
 # REW malnutrition risk
 
 Probabilistic estimates of child acute-malnutrition risk, built for decisions, from Rethinking
-Early Warning (REW).
+Early Warning (REW). Site: https://mjpuma.github.io/rew-malnutrition-risk/
 
 For each administrative unit, the package estimates the probability that acute malnutrition
 crosses decision-relevant thresholds 1–6 months ahead, with ranges rather than single numbers.
