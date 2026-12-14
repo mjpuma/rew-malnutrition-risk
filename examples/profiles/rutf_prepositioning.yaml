@@ -1,0 +1,14 @@
+# A decision profile, the bridge between REW Node 1 (decision mapping) and the model.
+# Fill it in WITH the organisation: who decides, what they do, how long it takes to
+# take effect, and what acting costs versus what it saves. Values below are illustrative.
+name: Pre-position RUTF for a critical malnutrition season
+action: Order and pre-position RUTF and open additional outpatient treatment sites
+lead_time_months: 3          # procurement + transport time; the forecast horizon used
+event_variable: gam
+event_threshold: 0.15        # IPC Acute Malnutrition Phase 4 (Critical) starts at 15% GAM (WHZ)
+cost_of_action: 1.0          # relative cost of pre-positioning for one unit
+avoidable_loss: 5.0          # relative loss averted if the event happens and we acted
+act_in_vain_penalty: 0.25    # credibility / diverted stock when it does not happen (Lopez et al. 2020)
+notes: >
+  Illustrative. Replace costs with programme figures (e.g. emergency airfreight premium,
+  stock-out mortality risk, cost of holding stock) agreed with the nutrition cluster.

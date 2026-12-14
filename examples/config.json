@@ -1,0 +1,12 @@
+{
+  "run_id": "example-run",
+  "panel": "data/panel.csv",
+  "test_years": [2021, 2022, 2023, 2024],
+  "horizons": [1, 2, 3, 4, 5, 6],
+  "profile": "examples/profiles/rutf_prepositioning.yaml",
+  "coverage": 0.55,
+  "coverage_sd": 0.10,
+  "caseload_months": 6,
+  "rutf_buffer": 0.2,
+  "out_dir": "output/example-run"
+}
