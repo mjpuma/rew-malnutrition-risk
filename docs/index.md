@@ -2,7 +2,7 @@
 title: REW malnutrition risk
 ---
 
-# REW malnutrition risk
+![REW Malnutrition Risk](assets/rew-malnutrition-risk-logo.png)
 
 Probabilistic estimates of child acute-malnutrition risk, built for decisions. Part of
 Rethinking Early Warning (REW), Columbia Climate School.
@@ -29,6 +29,7 @@ wrong. It is one input alongside IPC analyses and people who know the context.
   input, and the gates it must pass before operational use
 * [Model card](MODEL_CARD.md): intended use, data, evaluation, limitations
 * [Literature](LITERATURE.md): the published work the design rests on
+* [Pilot page: northern Nigeria](pilot.html): IPC phases by LGA and a sample decision card
 * [Demo report](demo/report.html): a full run on synthetic data, showing the backtest,
   calibration, decision value and needs estimates
 
@@ -37,7 +38,9 @@ wrong. It is one input alongside IPC analyses and people who know the context.
 The first pilot covers northeast and northwest Nigeria, where the IPC analysis released on
 2 December 2026 places 43 of 193 classified local government areas in acute malnutrition
 Phase 3 or worse now, and projects 109 for the May–September 2027 lean season. The IPC
-table used for the pilot, with its source and checks, is in
+**[Open the pilot page](pilot.html)**: a map of the IPC phases for all 205 analysed
+local government areas, now and in the IPC's projections, and a sample REW decision card
+(synthetic numbers). The data and the scripts that build them are in
 [`data/nigeria`](https://github.com/mjpuma/rew-malnutrition-risk/tree/main/data/nigeria).
 
 ## Method in brief

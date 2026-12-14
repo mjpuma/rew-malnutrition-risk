@@ -7,6 +7,8 @@ The REW pilot area. One row per local government area (LGA) analysed by the IPC.
 | `ipc_amn_nga_2026.py` | Transcription of Annex 3 of the IPC report (see Source) |
 | `build_table.py` | Writes the CSV and checks it against the report's totals |
 | `ipc_amn_lga_nigeria_2026.csv` | The table |
+| `build_boundaries.py` | Writes the boundary file from GRID3 polygons and checks every LGA matches |
+| `lga_boundaries_north.geojson` | Simplified LGA polygons for the northern states, keyed by `lga_id` |
 
 ## Columns
 
@@ -19,7 +21,7 @@ The REW pilot area. One row per local government area (LGA) analysed by the IPC.
 | `gam_whz_pct` | Global acute malnutrition, weight-for-height, percent of children 6–59 months; blank where none is given |
 | `phase_oct_dec_2026` | IPC acute malnutrition phase, current period |
 | `phase_jan_apr_2027`, `phase_may_sep_2027` | The IPC's own projections |
-| `boundary_name` | LGA name as spelled in the 2003 boundary file of the naijR R package, for joining to polygons |
+| `grid3_name` | LGA name as spelled in the GRID3 boundaries, for joining to polygons with `state` |
 
 A blank phase means the IPC found inadequate evidence to classify the LGA (12 LGAs, mostly where access is restricted).
 
@@ -30,14 +32,19 @@ A blank phase means the IPC found inadequate evidence to classify the LGA (12 LG
 ## Uses in REW
 
 * Outcome labels and the benchmark to beat: REW's estimates for these periods should be scored against the IPC projections, as well as against persistence and unit history.
-* The demo page for the pilot.
+* The [pilot page](https://mjpuma.github.io/rew-malnutrition-risk/pilot.html) on the project site, which reads copies of the CSV and GeoJSON in `docs/data/`; copy them again after a rebuild.
 
 ## Boundaries
 
-Not included. The polygons the demo page uses come from the naijR package, which is licensed GPL-3 and so cannot sit in this MIT-licensed repository. Get them from naijR (`data-raw/extdata/nigeria-lgas`) and join on `state` and `boundary_name`, or use GRID3 Nigeria LGA boundaries.
+`lga_boundaries_north.geojson` holds the 419 LGAs of the northern states, simplified for
+display; the 205 in the IPC table carry their `lga_id`. Source: GRID3 Nigeria local
+government area boundaries, redistributed by geoBoundaries (gbOpen NGA ADM2), licensed
+CC BY 4.0. `build_boundaries.py` gives the download links and rebuilds the file.
 
 ## Source
 
 Integrated Food Security Phase Classification (IPC). *Nigeria: Acute Malnutrition Situation October–December 2026 and Projections for January–April 2027 and May–September 2027.* Released 2 December 2026. https://www.ipcinfo.org/ipc-country-analysis/details-map/en/c/1165497/
+
+GRID3. *Nigeria Local Government Area Boundaries*, via geoBoundaries (Runfola et al. 2020), CC BY 4.0.
 
 The phases and GAM estimates are the IPC's. Credit the IPC and the Nigeria IPC Technical Working Group when using them, and check the report for any later update.

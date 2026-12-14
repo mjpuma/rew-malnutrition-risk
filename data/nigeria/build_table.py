@@ -10,23 +10,16 @@ from pathlib import Path
 
 from ipc_amn_nga_2026 import REGION, ROWS
 
-# LGA names as spelled in the 2003 LGA boundary file distributed with the naijR R package,
-# where they differ from the IPC spelling. Use boundary_name to join to those polygons.
-BOUNDARY_ALIAS = {
-    ("Adamawa", "Girei"): "Girie",
-    ("Adamawa", "Toungo"): "Teungo",
-    ("Kebbi", "Birnin Kebbi"): "Birnin-Kebbi",
-    ("Kebbi", "Danko/Wasagu"): "Danko Wasagu",
-    ("Niger", "Munya"): "Muya",
-    ("Sokoto", "Dange Shuni"): "Dange-Shuni",
-    ("Sokoto", "Wamakko"): "Wamako",
-    ("Yobe", "Bursari"): "Borsari",
-    ("Zamfara", "Birnin Magaji"): "Birnin-Magaji/Kiyaw",
-    ("Zamfara", "Talata Mafara"): "Talata-Mafara",
+# LGA names as spelled in the GRID3 Nigeria LGA boundaries (via geoBoundaries, CC BY 4.0),
+# where they differ from the IPC spelling. Use grid3_name with state to join to those polygons.
+GRID3_ALIAS = {
+    ("Kebbi", "Bagudo"): "Bagudu",
+    ("Kebbi", "Danko/Wasagu"): "Wasagu-Danko",
+    ("Zamfara", "Birnin Magaji"): "Birnin Magaji-Kiyaw",
 }
 
 COLUMNS = ["lga_id", "state", "region", "domain", "lga", "gam_whz_pct",
-           "phase_oct_dec_2026", "phase_jan_apr_2027", "phase_may_sep_2027", "boundary_name"]
+           "phase_oct_dec_2026", "phase_jan_apr_2027", "phase_may_sep_2027", "grid3_name"]
 
 
 def _blank(v):
@@ -54,7 +47,7 @@ def main(out="ipc_amn_lga_nigeria_2026.csv"):
         for r in ROWS:
             w.writerow([f"{r['state']}: {r['lga']}", r["state"], REGION[r["state"]], r["domain"],
                         r["lga"], _blank(r["gam"]), _blank(r["cur"]), _blank(r["jan"]),
-                        _blank(r["may"]), BOUNDARY_ALIAS.get((r["state"], r["lga"]), r["lga"])])
+                        _blank(r["may"]), GRID3_ALIAS.get((r["state"], r["lga"]), r["lga"])])
     print(f"wrote {path.name}: {len(ROWS)} LGAs")
 
 

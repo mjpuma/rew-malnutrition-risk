@@ -1,7 +1,10 @@
+<p align="center"><img src="assets/rew-malnutrition-risk-logo.png" width="700" alt="REW Malnutrition Risk: an arm-circumference tape around a widening risk band crossing an alert threshold"></p>
+
 # REW malnutrition risk
 
 Probabilistic estimates of child acute-malnutrition risk, built for decisions, from Rethinking
-Early Warning (REW). Site: https://mjpuma.github.io/rew-malnutrition-risk/
+Early Warning (REW). Site: https://mjpuma.github.io/rew-malnutrition-risk/ ·
+[northern Nigeria pilot page](https://mjpuma.github.io/rew-malnutrition-risk/pilot.html)
 
 For each administrative unit, the package estimates the probability that acute malnutrition
 crosses decision-relevant thresholds 1–6 months ahead, with ranges rather than single numbers.
@@ -120,7 +123,8 @@ rew_malnutrition_risk/triggers.py    decision profiles, cost-loss value curves
 rew_malnutrition_risk/runner.py      one run end to end
 rew_malnutrition_risk/report.py      HTML report
 rew_malnutrition_risk/synthetic.py   simulated panel for tests and demos
-data/nigeria/                        IPC acute malnutrition phases by LGA, northern Nigeria pilot
+data/nigeria/                        IPC acute malnutrition phases and GRID3 boundaries by LGA, Nigeria pilot
+docs/                                project site (GitHub Pages), incl. the pilot page
 ```
 
 ## Next steps
@@ -136,5 +140,5 @@ data/nigeria/                        IPC acute malnutrition phases by LGA, north
 
 ## License
 
-Code: MIT. The IPC data in `data/nigeria/` are the IPC's; see that folder's README for
-source and credit.
+Code: MIT. The IPC data in `data/nigeria/` are the IPC's and the boundaries are GRID3's
+(CC BY 4.0); see that folder's README for source and credit.

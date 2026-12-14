@@ -1,0 +1,2 @@
+example_unit,lead_time_months,prob_phase4_at_lead,trigger_threshold,cost_loss_ratio,sam_admissions_6mo_p50,sam_admissions_6mo_p5,sam_admissions_6mo_p95,rutf_cartons_p50,rutf_cartons_p95
+Example LGA (synthetic),3,0.72,0.2,0.25,1086,402,2120,1303,2544

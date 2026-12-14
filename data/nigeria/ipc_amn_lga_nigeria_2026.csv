@@ -1,4 +1,4 @@
-lga_id,state,region,domain,lga,gam_whz_pct,phase_oct_dec_2026,phase_jan_apr_2027,phase_may_sep_2027,boundary_name
+lga_id,state,region,domain,lga,gam_whz_pct,phase_oct_dec_2026,phase_jan_apr_2027,phase_may_sep_2027,grid3_name
 Adamawa: Gombi,Adamawa,North East,Northern Adamawa,Gombi,7.1,2,2,2,Gombi
 Adamawa: Hong,Adamawa,North East,Northern Adamawa,Hong,7.1,2,2,3,Hong
 Adamawa: Madagali,Adamawa,North East,Northern Adamawa,Madagali,7.1,2,2,3,Madagali
@@ -10,14 +10,14 @@ Adamawa: Song,Adamawa,North East,Northern Adamawa,Song,7.1,2,2,3,Song
 Adamawa: Demsa,Adamawa,North East,Southern Adamawa,Demsa,5.4,2,2,2,Demsa
 Adamawa: Fufore,Adamawa,North East,Southern Adamawa,Fufore,5.4,2,2,2,Fufore
 Adamawa: Ganye,Adamawa,North East,Southern Adamawa,Ganye,5.4,2,2,2,Ganye
-Adamawa: Girei,Adamawa,North East,Southern Adamawa,Girei,5.4,2,2,2,Girie
+Adamawa: Girei,Adamawa,North East,Southern Adamawa,Girei,5.4,2,2,2,Girei
 Adamawa: Guyuk,Adamawa,North East,Southern Adamawa,Guyuk,5.4,2,2,2,Guyuk
 Adamawa: Jada,Adamawa,North East,Southern Adamawa,Jada,5.4,2,2,2,Jada
 Adamawa: Lamurde,Adamawa,North East,Southern Adamawa,Lamurde,5.4,2,2,2,Lamurde
 Adamawa: Mayo-Belwa,Adamawa,North East,Southern Adamawa,Mayo-Belwa,5.4,2,2,2,Mayo-Belwa
 Adamawa: Numan,Adamawa,North East,Southern Adamawa,Numan,5.4,2,2,2,Numan
 Adamawa: Shelleng,Adamawa,North East,Southern Adamawa,Shelleng,5.4,2,2,2,Shelleng
-Adamawa: Toungo,Adamawa,North East,Southern Adamawa,Toungo,5.4,2,2,2,Teungo
+Adamawa: Toungo,Adamawa,North East,Southern Adamawa,Toungo,5.4,2,2,2,Toungo
 Adamawa: Yola North,Adamawa,North East,Southern Adamawa,Yola North,5.4,2,2,2,Yola North
 Adamawa: Yola South,Adamawa,North East,Southern Adamawa,Yola South,5.4,2,2,2,Yola South
 Borno: Damboa,Borno,North East,Central Borno,Damboa,19.4,4,4,4,Damboa
@@ -48,7 +48,7 @@ Borno: Hawul,Borno,North East,Southern Borno,Hawul,5.7,2,2,2,Hawul
 Borno: Kwaya Kusar,Borno,North East,Southern Borno,Kwaya Kusar,5.7,2,2,2,Kwaya Kusar
 Borno: Shani,Borno,North East,Southern Borno,Shani,5.7,2,2,2,Shani
 Yobe: Bade,Yobe,North East,Central Yobe,Bade,9.9,2,2,3,Bade
-Yobe: Bursari,Yobe,North East,Central Yobe,Bursari,9.9,2,2,3,Borsari
+Yobe: Bursari,Yobe,North East,Central Yobe,Bursari,9.9,2,2,3,Bursari
 Yobe: Geidam,Yobe,North East,Central Yobe,Geidam,9.9,2,2,3,Geidam
 Yobe: Jakusko,Yobe,North East,Central Yobe,Jakusko,9.9,2,2,3,Jakusko
 Yobe: Karasuwa,Yobe,North East,Northern Yobe,Karasuwa,12.6,3,3,3,Karasuwa
@@ -125,17 +125,17 @@ Kebbi: Aleiro,Kebbi,North West,Central Kebbi 1,Aleiro,7.8,2,2,2,Aleiro
 Kebbi: Arewa Dandi,Kebbi,North West,Central Kebbi 1,Arewa Dandi,7.8,2,2,2,Arewa Dandi
 Kebbi: Argungu,Kebbi,North West,Central Kebbi 1,Argungu,7.8,2,2,2,Argungu
 Kebbi: Augie,Kebbi,North West,Central Kebbi 1,Augie,7.8,2,2,2,Augie
-Kebbi: Birnin Kebbi,Kebbi,North West,Central Kebbi 1,Birnin Kebbi,7.8,2,2,2,Birnin-Kebbi
+Kebbi: Birnin Kebbi,Kebbi,North West,Central Kebbi 1,Birnin Kebbi,7.8,2,2,2,Birnin Kebbi
 Kebbi: Gwandu,Kebbi,North West,Central Kebbi 1,Gwandu,7.8,2,2,2,Gwandu
 Kebbi: Kalgo,Kebbi,North West,Central Kebbi 1,Kalgo,7.8,2,2,2,Kalgo
-Kebbi: Bagudo,Kebbi,North West,Central Kebbi 2,Bagudo,8.8,2,2,3,Bagudo
+Kebbi: Bagudo,Kebbi,North West,Central Kebbi 2,Bagudo,8.8,2,2,3,Bagudu
 Kebbi: Bunza,Kebbi,North West,Central Kebbi 2,Bunza,8.8,2,2,3,Bunza
 Kebbi: Dandi,Kebbi,North West,Central Kebbi 2,Dandi,8.8,2,2,3,Dandi
 Kebbi: Jega,Kebbi,North West,Central Kebbi 2,Jega,8.8,2,2,3,Jega
 Kebbi: Koko/Besse,Kebbi,North West,Central Kebbi 2,Koko/Besse,8.8,2,2,3,Koko/Besse
 Kebbi: Maiyama,Kebbi,North West,Central Kebbi 2,Maiyama,8.8,2,2,3,Maiyama
 Kebbi: Suru,Kebbi,North West,Central Kebbi 2,Suru,8.8,2,2,3,Suru
-Kebbi: Danko/Wasagu,Kebbi,North West,Southern Kebbi,Danko/Wasagu,7.2,2,2,3,Danko Wasagu
+Kebbi: Danko/Wasagu,Kebbi,North West,Southern Kebbi,Danko/Wasagu,7.2,2,2,3,Wasagu-Danko
 Kebbi: Fakai,Kebbi,North West,Southern Kebbi,Fakai,7.2,2,2,3,Fakai
 Kebbi: Ngaski,Kebbi,North West,Southern Kebbi,Ngaski,7.2,2,2,2,Ngaski
 Kebbi: Sakaba,Kebbi,North West,Southern Kebbi,Sakaba,7.2,2,2,3,Sakaba
@@ -143,10 +143,10 @@ Kebbi: Shanga,Kebbi,North West,Southern Kebbi,Shanga,7.2,2,2,2,Shanga
 Kebbi: Yauri,Kebbi,North West,Southern Kebbi,Yauri,7.2,2,2,2,Yauri
 Kebbi: Zuru,Kebbi,North West,Southern Kebbi,Zuru,7.2,2,2,3,Zuru
 Sokoto: Bodinga,Sokoto,North West,Central Sokoto 1,Bodinga,16.9,4,4,4,Bodinga
-Sokoto: Dange Shuni,Sokoto,North West,Central Sokoto 1,Dange Shuni,11.1,3,3,3,Dange-Shuni
+Sokoto: Dange Shuni,Sokoto,North West,Central Sokoto 1,Dange Shuni,11.1,3,3,3,Dange Shuni
 Sokoto: Sokoto North,Sokoto,North West,Central Sokoto 1,Sokoto North,,3,3,3,Sokoto North
 Sokoto: Sokoto South,Sokoto,North West,Central Sokoto 1,Sokoto South,,3,3,3,Sokoto South
-Sokoto: Wamakko,Sokoto,North West,Central Sokoto 1,Wamakko,,3,3,3,Wamako
+Sokoto: Wamakko,Sokoto,North West,Central Sokoto 1,Wamakko,,3,3,3,Wamakko
 Sokoto: Binji,Sokoto,North West,Central Sokoto 2,Binji,10.2,3,2,3,Binji
 Sokoto: Gudu,Sokoto,North West,Central Sokoto 2,Gudu,10.2,3,2,3,Gudu
 Sokoto: Silame,Sokoto,North West,Central Sokoto 2,Silame,10.2,3,2,3,Silame
@@ -170,7 +170,7 @@ Zamfara: Gusau,Zamfara,North West,Central Zamfara,Gusau,7.4,2,2,2,Gusau
 Zamfara: Maru,Zamfara,North West,Central Zamfara,Maru,7.4,2,2,3,Maru
 Zamfara: Tsafe,Zamfara,North West,Central Zamfara,Tsafe,7.4,2,2,3,Tsafe
 Zamfara: Bakura,Zamfara,North West,Northern Zamfara,Bakura,8.1,2,2,3,Bakura
-Zamfara: Birnin Magaji,Zamfara,North West,Northern Zamfara,Birnin Magaji,8.1,2,2,3,Birnin-Magaji/Kiyaw
+Zamfara: Birnin Magaji,Zamfara,North West,Northern Zamfara,Birnin Magaji,8.1,2,2,3,Birnin Magaji-Kiyaw
 Zamfara: Kaura Namoda,Zamfara,North West,Northern Zamfara,Kaura Namoda,8.1,2,2,3,Kaura Namoda
 Zamfara: Shinkafi,Zamfara,North West,Northern Zamfara,Shinkafi,8.1,2,2,3,Shinkafi
 Zamfara: Zurmi,Zamfara,North West,Northern Zamfara,Zurmi,8.1,2,2,3,Zurmi
@@ -178,7 +178,7 @@ Zamfara: Anka,Zamfara,North West,Western Zamfara,Anka,7.5,2,3,3,Anka
 Zamfara: Bukkuyum,Zamfara,North West,Western Zamfara,Bukkuyum,7.5,2,3,3,Bukkuyum
 Zamfara: Gummi,Zamfara,North West,Western Zamfara,Gummi,7.5,2,2,3,Gummi
 Zamfara: Maradun,Zamfara,North West,Western Zamfara,Maradun,7.5,2,2,3,Maradun
-Zamfara: Talata Mafara,Zamfara,North West,Western Zamfara,Talata Mafara,7.5,2,2,3,Talata-Mafara
+Zamfara: Talata Mafara,Zamfara,North West,Western Zamfara,Talata Mafara,7.5,2,2,3,Talata Mafara
 Niger: Agwara,Niger,North Central,Niger North,Agwara,,,,,Agwara
 Niger: Borgu,Niger,North Central,Niger North,Borgu,,,,,Borgu
 Niger: Kontagora,Niger,North Central,Niger North,Kontagora,,,,,Kontagora
@@ -190,7 +190,7 @@ Niger: Wushishi,Niger,North Central,Niger North,Wushishi,,,,,Wushishi
 Niger: Bosso,Niger,North Central,Niger South East,Bosso,3.6,1,1,1,Bosso
 Niger: Chanchaga,Niger,North Central,Niger South East,Chanchaga,3.6,1,1,1,Chanchaga
 Niger: Gurara,Niger,North Central,Niger South East,Gurara,3.6,1,1,1,Gurara
-Niger: Munya,Niger,North Central,Niger South East,Munya,3.6,1,1,1,Muya
+Niger: Munya,Niger,North Central,Niger South East,Munya,3.6,1,1,1,Munya
 Niger: Paikoro,Niger,North Central,Niger South East,Paikoro,3.6,1,1,1,Paikoro
 Niger: Rafi,Niger,North Central,Niger South East,Rafi,3.6,1,1,1,Rafi
 Niger: Shiroro,Niger,North Central,Niger South East,Shiroro,3.6,1,1,1,Shiroro

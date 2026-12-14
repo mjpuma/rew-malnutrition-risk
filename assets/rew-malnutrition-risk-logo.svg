@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">REW Malnutrition Risk</title>
+  <desc id="desc">A child's arm-circumference tape in green, yellow and red wrapped around a risk outlook: a widening probability band crossing a dashed alert threshold, beside a grain sprig.</desc>
+  <rect width="1600" height="520" fill="#F7F2E7"/>
+
+  <!-- grain sprig, behind the emblem -->
+  <g transform="translate(-14,0)">
+  <path d="M96 380 C90 320 94 270 104 214" fill="none" stroke="#A8802F" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#D7B160" stroke="#A8802F" stroke-width="1.5">
+    <path d="M100 236 Q80 230 74 210 Q94 212 100 236Z"/>
+    <path d="M101 226 Q118 214 120 196 Q104 202 101 226Z"/>
+    <path d="M96 270 Q76 264 70 244 Q90 246 96 270Z"/>
+    <path d="M97 260 Q116 250 118 232 Q102 236 97 260Z"/>
+    <path d="M92 304 Q72 298 66 278 Q86 280 92 304Z"/>
+    <path d="M93 294 Q112 284 114 266 Q98 270 93 294Z"/>
+    <path d="M104 212 Q96 196 104 180 Q114 196 104 212Z"/>
+  </g>
+
+  </g>
+  <!-- emblem -->
+  <g transform="translate(40,0)">
+  <circle cx="270" cy="260" r="200" fill="#FFFBF2" stroke="#123E4C" stroke-width="10"/>
+  <circle cx="270" cy="260" r="180" fill="none" stroke="#D9CDB4" stroke-width="2"/>
+
+  <!-- grid -->
+  <g stroke="#E4DAC6" stroke-width="2">
+    <path d="M128 300H412 M128 240H412 M128 180H412"/>
+  </g>
+
+  <!-- risk outlook: band widening with lead time -->
+  <path d="M138 318 L198 300 L258 272 L318 232 L378 190 L404 172 L404 300 L378 290 L318 286 L258 290 L198 304 L138 322 Z" fill="#8FB09A" fill-opacity="0.55"/>
+  <path d="M138 318 L198 300 L258 280 L318 256 L378 236 L404 228 L404 286 L378 282 L318 276 L258 284 L198 302 L138 321 Z" fill="#5E8F74" fill-opacity="0.55"/>
+  <!-- alert threshold -->
+  <path d="M128 222H412" stroke="#B5523A" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <!-- median -->
+  <path d="M138 320 L198 302 L258 282 L318 264 L378 252 L404 248" fill="none" stroke="#123E4C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#C9962E" stroke="#FFFBF2" stroke-width="3">
+    <circle cx="198" cy="302" r="8"/><circle cx="258" cy="282" r="8"/><circle cx="318" cy="264" r="8"/><circle cx="378" cy="252" r="9"/>
+  </g>
+
+  <!-- MUAC tape wrapping the base of the emblem -->
+  <g fill="none" stroke-width="30" stroke-linecap="butt">
+    <path d="M118 352 A190 190 0 0 0 196 432" stroke="#3E8E5A"/>
+    <path d="M200 434 A190 190 0 0 0 296 452" stroke="#E2B53A"/>
+    <path d="M300 452 A190 190 0 0 0 422 352" stroke="#C0472F"/>
+  </g>
+  <g stroke="#FFFBF2" stroke-width="3" stroke-linecap="round">
+    <path d="M146 384 L160 372 M172 406 L184 392 M232 444 L236 426 M264 450 L266 432 M330 446 L324 428 M360 432 L352 416 M390 408 L378 396"/>
+  </g>
+
+  </g>
+  <!-- wordmark -->
+  <text x="560" y="170" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="30" font-weight="700" letter-spacing="7" fill="#8A6A2E">RETHINKING EARLY WARNING</text>
+  <text x="552" y="282" font-family="Georgia, Gelasio, 'Times New Roman', serif" font-size="112" font-weight="700" fill="#123E4C" letter-spacing="-2">Malnutrition</text>
+  <text x="556" y="380" font-family="Georgia, Gelasio, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#B5523A" letter-spacing="-1">Risk</text>
+  <path d="M790 352 H1500" stroke="#C9962E" stroke-width="5" stroke-linecap="round"/>
+  <text x="560" y="440" font-family="Georgia, Gelasio, 'Times New Roman', serif" font-style="italic" font-size="34" fill="#4E5B5F">Acute-malnutrition risk for decisions under uncertainty</text>
+</svg>
