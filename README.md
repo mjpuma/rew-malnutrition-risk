@@ -122,6 +122,7 @@ rew_malnutrition_risk/caseload.py    caseload, admissions, RUTF; local incidence
 rew_malnutrition_risk/triggers.py    decision profiles, cost-loss value curves
 rew_malnutrition_risk/runner.py      one run end to end
 rew_malnutrition_risk/report.py      HTML report
+rew_malnutrition_risk/glossary.py    term definitions shown as bubbles in the report and on the site
 rew_malnutrition_risk/synthetic.py   simulated panel for tests and demos
 data/nigeria/                        IPC acute malnutrition phases and GRID3 boundaries by LGA, Nigeria pilot
 docs/                                project site (GitHub Pages), incl. the pilot page

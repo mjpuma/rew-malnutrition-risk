@@ -43,6 +43,7 @@ h3{font-size:15px;margin:0;font-weight:650}
 .hatch{background:repeating-linear-gradient(45deg,#9a9a9a 0 2px,transparent 2px 5px)}
 .box{position:relative}
 .tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.45;max-width:250px;z-index:2;opacity:0}
+.tip .gl-term{border:0}
 .tip strong{display:block;font-size:13.5px}
 .tip .m{color:var(--ink-3)}
 svg text{font-family:inherit}
@@ -75,6 +76,7 @@ footer{margin-top:24px;font-size:12.5px;color:var(--ink-3)}
     <nav><a href="./">Overview</a><a href="SCIENTIFIC_BASIS.html">Scientific basis</a><a href="MODEL_CARD.html">Model card</a><a href="demo/report.html">Demo report</a><a href="https://github.com/mjpuma/rew-malnutrition-risk">Code</a></nav>
   </div>
 
+  <main>
   <h1>Acute malnutrition in northern Nigeria, by local government area</h1>
   <p class="lede" id="lede">Loading the IPC analysis…</p>
 
@@ -162,10 +164,13 @@ footer{margin-top:24px;font-size:12.5px;color:var(--ink-3)}
     </ul>
   </section>
 
+  <p class="sub">Underlined terms: hover, focus or tap for a definition.</p>
+  </main>
   <footer>REW Malnutrition Risk · Rethinking Early Warning · Center for Climate Systems Research, Columbia Climate School · Research prototype v0.1</footer>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="assets/glossary.js"></script>
 <script>
 const PERIODS = [
   {col: 'phase_oct_dec_2026', label: 'Oct–Dec 2026'},
@@ -361,6 +366,7 @@ Promise.all([
 ]).then(([ipc, geo, fc, nd]) => {
   IPC = ipc; GEO = geo;
   headline(); drawMap(); drawStates(); drawTable(); drawSample(fc, nd);
+  window.glossary.scan(document.querySelector('main') || document.querySelector('.wrap'));
   let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { drawMap(); drawStates(); $('fc').replaceChildren(); drawSample(fc, nd); }, 150); });
 }).catch((e) => { $('lede').innerHTML = '<span class="err">The data could not be loaded: ' + e.message + '</span>'; });
 </script>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    <script defer src="{{ "/assets/glossary.js" | relative_url }}"></script>
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body" data-glossary="page">
+      {% if page.url != "/" %}<p><a href="{{ "/" | relative_url }}"><img src="{{ "/assets/rew-malnutrition-risk-logo.png" | relative_url }}" alt="REW Malnutrition Risk" width="320"></a></p>{% endif %}
+      {{ content }}
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
+        Underlined terms: hover, focus or tap for a definition. ·
+        <a href="https://github.com/mjpuma/rew-malnutrition-risk">Code on GitHub</a>
+      </div>
+    </div>
+  </body>
+</html>

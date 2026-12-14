@@ -12,6 +12,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
+from .glossary import html_snippet
 from .features import expit  # noqa: E402
 
 # Validated categorical order (blue, orange, aqua); identity is also carried by direct
@@ -151,7 +152,7 @@ h1{{font-size:1.5rem}} h2{{font-size:1.15rem;margin-top:2rem}}
 img{{max-width:100%}} .banner{{background:#fff4d6;border:1px solid #f2a600;padding:.6rem .9rem;border-radius:6px;font-weight:600}}
 table.t{{border-collapse:collapse;font-size:12px;margin:.5rem 0}} table.t th,table.t td{{padding:3px 8px;border-bottom:1px solid #e7e7e7;text-align:right}}
 table.t th{{color:#666}} details summary{{cursor:pointer;color:#666}} code{{font-size:12px}}
-</style></head><body>
+</style></head><body data-glossary='block'>
 <h1>{html.escape(title)}</h1>{banner}
 <p>{notes}</p>
 <h2>1. Forecast skill (rolling-origin backtest)</h2>
@@ -181,6 +182,8 @@ versus the default 2.6.</p>
 <h2>4. What drives the median estimate</h2>
 <div class='card'><p>Permutation importance (increase in absolute error when a feature is shuffled).</p>
 {_table(importance.head(15).rename_axis('feature').reset_index(name='importance'), '{:.4f}')}</div>
+<p style='color:#666;font-size:12px'>Underlined terms: hover, focus or tap for a definition.</p>
+{html_snippet()}
 </body></html>"""
     with open(path, "w") as fh:
         fh.write(body)

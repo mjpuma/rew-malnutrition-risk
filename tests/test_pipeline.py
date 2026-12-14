@@ -125,3 +125,12 @@ def test_adapters_roundtrip():
     panel = assemble_panel(units, "2020-01", "2020-06", sv, ac)
     validate_panel(panel)
     assert panel["conflict_events"].sum() == 1
+
+
+def test_glossary_script():
+    from rew_malnutrition_risk import glossary
+    js = glossary.javascript()
+    assert "__TERMS__" not in js and "__PATTERNS__" not in js
+    assert all(d.strip() for d in glossary.TERMS.values())
+    for code in ("CRPS", "GAM", "IPC", "cover80", "crps_pp"):
+        assert code in glossary.TERMS
